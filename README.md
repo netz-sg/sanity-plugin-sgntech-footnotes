@@ -33,7 +33,7 @@
 npm install sanity-plugin-sgntech-footnotes
 ```
 
-Requires Sanity Studio v5 or v6 and React 18 or 19. No runtime dependencies.
+Requires Sanity Studio 6.27 or newer, or Studio 7, and React 19.2.2 or newer. For Studio v5 or v6 releases before 6.27, or React 18, install version 1.x. No runtime dependencies.
 
 📦 On npm: [sanity-plugin-sgntech-footnotes](https://www.npmjs.com/package/sanity-plugin-sgntech-footnotes)
 

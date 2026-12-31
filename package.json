@@ -10,6 +10,7 @@
     "references",
     "sanity",
     "sanity-plugin",
+    "sanity-studio-plugin",
     "sources"
   ],
   "homepage": "https://github.com/netz-sg/sanity-plugin-sgntech-footnotes#readme",
@@ -41,12 +42,8 @@
   },
   "publishConfig": {
     "exports": {
-      ".": {
-        "default": "./dist/index.js"
-      },
-      "./render": {
-        "default": "./dist/render.js"
-      },
+      ".": "./dist/index.js",
+      "./render": "./dist/render.js",
       "./package.json": "./package.json"
     }
   },
@@ -62,25 +59,25 @@
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
-    "@sanity/pkg-utils": "^11.0.17",
-    "@sanity/plugin-kit": "^10.0.2",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@types/react": "^19.2.18",
-    "oxfmt": "^0.60.0",
-    "oxlint": "^1.76.0",
-    "oxlint-tsgolint": "^7.0.2001",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "sanity": "^6.8.0",
-    "styled-components": "^6.4.4",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3",
     "vitest": "^3.2.4"
   },
   "peerDependencies": {
-    "react": "^18 || ^19",
-    "sanity": "^5 || ^6.0.0-0"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   }
 }
